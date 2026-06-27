@@ -1,0 +1,24 @@
+nome: "Path Shards"
+abreviacao: "pash"
+descricao: "Projetos pessoais de tecnologia e inovação"
+
+projetos:
+  pash-iah:
+    nome: "Path Shards AI Hub"
+    descricao: "Sistema de gerenciamento de projetos com IA"
+    repositorios:
+      - nome: pash-iah-infra
+        url: "https://github.com/sh4dowmyst1c/pash-iah-infra"
+        branch_padrao: master
+      - nome: pash-iah-api
+        url: "https://github.com/sh4dowmyst1c/pash-iah-api"
+        branch_padrao: master
+      - nome: pash-iah-engine
+        url: "https://github.com/sh4dowmyst1c/pash-iah-engine"
+        branch_padrao: master
+      - nome: pash-iah-web
+        url: "https://github.com/sh4dowmyst1c/pash-iah-web"
+        branch_padrao: master
+      - nome: pash-iah-config
+        url: "https://github.com/sh4dowmyst1c/pash-iah-config"
+        branch_padrao: master
