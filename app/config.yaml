@@ -1,0 +1,22 @@
+geral:
+  nome: "Path Shards AI Hub"
+  organizacao: "pash"
+  projeto: "pash-iah"
+  llm_padrao: "ollama"
+  modo_dev: true
+
+llm:
+  provedores:
+    ollama:
+      url: "http://localhost:11434"
+      modelo: "llama3.2"
+    deepseek:
+      url: "https://api.deepseek.com/v1"
+      modelo: "deepseek-v4-flash"
+      api_key_env: "DEEPSEEK_API_KEY"
+
+escopos_disponiveis:
+  - global
+  - organizacao
+  - projeto
+  - repositorio
