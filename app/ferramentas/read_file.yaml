@@ -1,0 +1,7 @@
+name: "Read File"
+description: "Lê o conteúdo de um arquivo do repositório"
+params:
+  - name: path
+    type: string
+    required: true
+    description: "Caminho do arquivo"

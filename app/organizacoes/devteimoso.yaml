@@ -1,0 +1,11 @@
+name: "DevTeimoso"
+slug: devteimoso
+description: "Projetos pessoais de desenvolvimento"
+projects:
+  canal-de-cortes:
+    name: "Canal de Cortes"
+    description: "Projeto de cortes de vídeo automatizados"
+    repos:
+      - name: infra
+        url: github.com/devteimoso/canal-de-cortes-infra
+        default_branch: main

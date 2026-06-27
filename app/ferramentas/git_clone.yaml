@@ -1,0 +1,11 @@
+name: "Git Clone"
+description: "Clona ou atualiza um repositório Git"
+params:
+  - name: url
+    type: string
+    required: true
+    description: "URL do repositório"
+  - name: branch
+    type: string
+    default: master
+    description: "Branch para clonar"

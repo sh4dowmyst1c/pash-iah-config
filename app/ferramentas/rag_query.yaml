@@ -1,0 +1,15 @@
+name: "RAG Query"
+description: "Busca contexto relevante no OpenSearch usando busca vetorial"
+params:
+  - name: query
+    type: string
+    required: true
+    description: "Texto da busca"
+  - name: escopo
+    type: string
+    required: false
+    description: "Filtro de escopo (org/projeto/repo)"
+  - name: max_results
+    type: integer
+    default: 5
+    description: "Número máximo de resultados"
